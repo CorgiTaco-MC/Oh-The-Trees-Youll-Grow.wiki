@@ -27,7 +27,7 @@ Please make sure to do the steps in the [Making And Saving Your Tree Pieces](htt
 
 ![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/f6ea4797-08a1-4aa9-bee3-0af74fb65e57)
 
-5. Change `Data pack details here.` to whatever description you'd like just keep the description within the quotes: 
+5. Change `Data pack details here.` to whatever description you'd like just keep the description within the quotes:
 
 ![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/62691356-c674-4b49-8494-ae1564a16ed0)
 
@@ -53,7 +53,7 @@ This should now store your tree's NBT pieces in your data pack.
 
 # Creating your tree configured feature.
 
-1. In the `configured_feature` folder make a file named `<tree_name>.json`: 
+1. In the `configured_feature` folder make a file named `<tree_name>.json`:
 
 ![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/b20e8f23-8f42-47a0-b0ec-ad560917530f)
 
@@ -72,7 +72,7 @@ This should now store your tree's NBT pieces in your data pack.
 3. Inside of the `"config" {}` brackets we will now begin configuring our tree for generation.
 
 ## Configuring your Tree Configured Feature
-1. The first config value we will define is the path to our trunk structure piece/nbt for the `"base_location"` field (*this is what you pasted inside of the "Structure Name" inside of the Structure block! So it should look something like: `namespace:features/trees/<tree_type>/<tree_type>_trunk1`): 
+1. The first config value we will define is the path to our trunk structure piece/nbt for the `"base_location"` field (*this is what you pasted inside of the "Structure Name" inside of the Structure block! So it should look something like: `namespace:features/trees/<tree_type>/<tree_type>_trunk1`):
 ```json
 "type": "ohthetreesyoullgrow:tree_from_nbt_v1",
   "config": {
@@ -80,7 +80,7 @@ This should now store your tree's NBT pieces in your data pack.
 }
 ```
 
-2. The second config value we will define is the path to our canopy structure piece/nbt for the `"canopy_location"` field (*this is what you pasted inside of the "Structure Name" inside of the Structure block! So it should look something like: `namespace:features/trees/<tree_type>/<tree_type>_canopy1`): 
+2. The second config value we will define is the path to our canopy structure piece/nbt for the `"canopy_location"` field (*this is what you pasted inside of the "Structure Name" inside of the Structure block! So it should look something like: `namespace:features/trees/<tree_type>/<tree_type>_canopy1`):
 ```json
 "type": "ohthetreesyoullgrow:tree_from_nbt_v1",
   "config": {
@@ -243,7 +243,7 @@ This should now store your tree's NBT pieces in your data pack.
     "leaves_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:jungle_leaves",
+        "Name": "minecraft:acacia_leaves",
         "Properties": {
           "distance": "7",
           "persistent": "false",
@@ -297,7 +297,7 @@ This should now store your tree's NBT pieces in your data pack.
     "leaves_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:jungle_leaves",
+        "Name": "minecraft:acacia_leaves",
         "Properties": {
           "distance": "7",
           "persistent": "false",
@@ -354,7 +354,7 @@ This should now store your tree's NBT pieces in your data pack.
     "leaves_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:jungle_leaves",
+        "Name": "minecraft:acacia_leaves",
         "Properties": {
           "distance": "7",
           "persistent": "false",
@@ -368,7 +368,7 @@ This should now store your tree's NBT pieces in your data pack.
     "log_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:jungle_log",
+        "Name": "minecraft:acacia_log",
         "Properties": {
           "axis": "y"
         }
@@ -420,7 +420,7 @@ This should now store your tree's NBT pieces in your data pack.
     "leaves_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:jungle_leaves",
+        "Name": "minecraft:acacia_leaves",
         "Properties": {
           "distance": "7",
           "persistent": "false",
@@ -434,7 +434,7 @@ This should now store your tree's NBT pieces in your data pack.
     "log_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:jungle_log",
+        "Name": "minecraft:acacia_log",
         "Properties": {
           "axis": "y"
         }
@@ -489,7 +489,7 @@ This should now store your tree's NBT pieces in your data pack.
     "leaves_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:jungle_leaves",
+        "Name": "minecraft:acacia_leaves",
         "Properties": {
           "distance": "7",
           "persistent": "false",
@@ -503,7 +503,7 @@ This should now store your tree's NBT pieces in your data pack.
     "log_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:jungle_log",
+        "Name": "minecraft:acacia_log",
         "Properties": {
           "axis": "y"
         }
@@ -516,3 +516,6 @@ This should now store your tree's NBT pieces in your data pack.
 }
 ```
 *Make sure to add commas after each field definition if it has a field defined after it!*
+
+
+# Creating your tree placed feature
