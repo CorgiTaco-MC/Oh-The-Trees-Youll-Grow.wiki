@@ -446,3 +446,73 @@ This should now store your tree's NBT pieces in your data pack.
 }
 ```
 *Make sure to add commas after each field definition if it has a field defined after it!*
+
+10. The eleventh and final config value we will define is what additional blocks to place from our structure/NBT. This is a list of the type of blocks we used in our structure/NBT that we want to place in the world alongside our tree. If you used glowstone in your structure/NBT add glowstone to the list. If you used netherite blocks, diamond blocks, and emerald blocks in your structure/NBT add netherite blocks, diamond blocks, and emerald blocks to the list. Applied to both canopy and trunk pieces. This field is defined as `"place_from_nbt"`.
+```json
+"type": "ohthetreesyoullgrow:tree_from_nbt_v1",
+  "config": {
+    "base_location": "ohthetreesyoullgrow:features/trees/testv1/test_tree_trunk1",
+    "canopy_location": "ohthetreesyoullgrow:features/trees/testv1/test_tree_canopy1",
+    "can_grow_on_filter": {
+      "type": "minecraft:matching_block_tag",
+      "tag": "minecraft:dirt"
+    },
+    "can_leaves_place_filter": {
+      "type": "minecraft:replaceable"
+    }, 
+    "decorators": [
+      {
+        "type": "minecraft:alter_ground",
+        "provider": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "minecraft:moss_block"
+          }
+        }
+      },
+      {
+        "type": "minecraft:leave_vine",
+        "probability": 0.5
+      },
+      {
+        "type": "minecraft:beehive",
+        "probability": 0.2
+      }
+    ],
+    "height": {
+      "type": "minecraft:uniform",
+      "value": {
+        "max_inclusive": 10,
+        "min_inclusive": 5
+      }
+    },
+    "leaves_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:jungle_leaves",
+        "Properties": {
+          "distance": "7",
+          "persistent": "false",
+          "waterlogged": "false"
+        }
+      }
+    },
+    "leaves_target": [
+      "minecraft:oak_leaves"
+    ],
+    "log_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:jungle_log",
+        "Properties": {
+          "axis": "y"
+        }
+      }
+    },
+    "log_target": [
+      "minecraft:oak_log"
+    ],
+    "place_from_nbt": []
+}
+```
+*Make sure to add commas after each field definition if it has a field defined after it!*
