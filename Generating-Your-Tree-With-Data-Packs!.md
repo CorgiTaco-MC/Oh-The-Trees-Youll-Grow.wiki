@@ -89,3 +89,31 @@ This should now store your tree's NBT pieces in your data pack.
 }
 ```
 *Make sure to add commas after each field definition if it has a field defined after it!*
+
+3. The third config value we will define is the block filter for which this tree is allowed to grow on. This filter works by checking all of the red wool positions defined by the trunk and ensuring all of these positions reach a block that meets the criteria of this filter. For this example we will be using Minecraft's Matching block tag filter for dirt blocks. The filter is defined by the `can_grow_on_filter` field.
+```json
+"type": "ohthetreesyoullgrow:tree_from_nbt_v1",
+  "config": {
+    "base_location": "ohthetreesyoullgrow:features/trees/testv1/test_tree_trunk1",
+    "canopy_location": "ohthetreesyoullgrow:features/trees/testv1/test_tree_canopy1",
+    "can_grow_on_filter": {
+      "type": "minecraft:matching_block_tag",
+      "tag": "minecraft:dirt"
+    }
+}
+```
+*Make sure to add commas after each field definition if it has a field defined after it!*
+
+4. The fourth config value we will define is the block filter for which this tree's leaves are allowed to place. This filter works by checking all of the leaves defined by the trunk and canopy and checking that each leaves block meets the criteria of this filter before placing itself. For this example we will be using Minecraft's Replaceable block filter. The filter is defined by the `can_grow_on_filter` field.
+```json
+"type": "ohthetreesyoullgrow:tree_from_nbt_v1",
+  "config": {
+    "base_location": "ohthetreesyoullgrow:features/trees/testv1/test_tree_trunk1",
+    "canopy_location": "ohthetreesyoullgrow:features/trees/testv1/test_tree_canopy1",
+    "can_grow_on_filter": {
+      "type": "minecraft:matching_block_tag",
+      "tag": "minecraft:dirt"
+    }
+}
+```
+*Make sure to add commas after each field definition if it has a field defined after it!*
