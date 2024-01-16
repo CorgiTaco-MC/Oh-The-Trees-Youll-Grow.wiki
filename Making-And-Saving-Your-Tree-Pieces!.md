@@ -1,5 +1,3 @@
-# Making And Saving Your Tree Pieces!
-
 
 ## Trunk Piece
 1. To begin we need to create our trunk piece. This is what will be at the bottom/base of our tree.
