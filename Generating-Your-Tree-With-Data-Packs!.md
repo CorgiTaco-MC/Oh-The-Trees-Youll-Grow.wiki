@@ -120,3 +120,39 @@ This should now store your tree's NBT pieces in your data pack.
 }
 ```
 *Make sure to add commas after each field definition if it has a field defined after it!*
+
+5. The fifth config value we will define is a list of tree decorators. Tree decorators are a vanilla system used in vanilla trees, they're responsible for placing decorations on trees such as but not limited to: Vines, Beehives, Podzol disks(beneath large source trees). Mods may add additional decorators and we may be able to use these! For this example we will be using Minecraft's beehive, vine, and podzol disk tree decorators. The list of decorators is defined by the `decorators` field and it must accept an array.
+```json
+"type": "ohthetreesyoullgrow:tree_from_nbt_v1",
+  "config": {
+    "base_location": "ohthetreesyoullgrow:features/trees/testv1/test_tree_trunk1",
+    "canopy_location": "ohthetreesyoullgrow:features/trees/testv1/test_tree_canopy1",
+    "can_grow_on_filter": {
+      "type": "minecraft:matching_block_tag",
+      "tag": "minecraft:dirt"
+    },
+    "can_leaves_place_filter": {
+      "type": "minecraft:replaceable"
+    }, 
+    "decorators": [
+      {
+        "type": "minecraft:alter_ground",
+        "provider": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "minecraft:moss_block"
+          }
+        }
+      },
+      {
+        "type": "minecraft:leave_vine",
+        "probability": 0.5
+      },
+      {
+        "type": "minecraft:beehive",
+        "probability": 0.2
+      }
+    ]
+}
+```
+*Make sure to add commas after each field definition if it has a field defined after it!*
