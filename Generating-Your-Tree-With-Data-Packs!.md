@@ -447,7 +447,7 @@ This should now store your tree's NBT pieces in your data pack.
 ```
 *Make sure to add commas after each field definition if it has a field defined after it!*
 
-10. The eleventh and final config value we will define is what additional blocks to place from our structure/NBT. This is a list of the type of blocks we used in our structure/NBT that we want to place in the world alongside our tree. If you used glowstone in your structure/NBT add glowstone to the list. If you used netherite blocks, diamond blocks, and emerald blocks in your structure/NBT add netherite blocks, diamond blocks, and emerald blocks to the list. Applied to both canopy and trunk pieces. This field is defined as `"place_from_nbt"`.
+11. The eleventh and final config value we will define is what additional blocks to place from our structure/NBT. This is a list of the type of blocks we used in our structure/NBT that we want to place in the world alongside our tree. If you used glowstone in your structure/NBT add glowstone to the list. If you used netherite blocks, diamond blocks, and emerald blocks in your structure/NBT add netherite blocks, diamond blocks, and emerald blocks to the list. Applied to both canopy and trunk pieces. This field is defined as `"place_from_nbt"`.
 ```json
 "type": "ohthetreesyoullgrow:tree_from_nbt_v1",
   "config": {
