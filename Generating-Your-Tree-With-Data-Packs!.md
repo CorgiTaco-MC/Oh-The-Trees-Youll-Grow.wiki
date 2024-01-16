@@ -158,7 +158,7 @@ This should now store your tree's NBT pieces in your data pack.
 *Make sure to add commas after each field definition if it has a field defined after it!*
 
 
-5. The sixth config value we will define is our tree's height. We use Mojang's provided int providers to let us obtain a range of numbers or a single  constant number. In this example we will use Mojang's Uniform Int Provider which lets us get a random number between a min and max range. This field is defined by `"height"`.
+6. The sixth config value we will define is our tree's height. We use Mojang's provided int providers to let us obtain a range of numbers or a single  constant number. In this example we will use Mojang's Uniform Int Provider which lets us get a random number between a min and max range. This field is defined by `"height"`.
 ```json
 "type": "ohthetreesyoullgrow:tree_from_nbt_v1",
   "config": {
@@ -195,6 +195,60 @@ This should now store your tree's NBT pieces in your data pack.
       "value": {
         "max_inclusive": 10,
         "min_inclusive": 5
+      }
+    }
+}
+```
+*Make sure to add commas after each field definition if it has a field defined after it!*
+
+7. The seventh config value we will define is our tree's leaves provider. We use Mojang's provided block state providers to let us obtain block state(s). In this example we will use Mojang's Simple StateProvider which lets us get a constant block state. This field is defined by `"leaves_provider"`. *Do not worry about defining a leave's distance and persistence, the code internally will automatically set the distance and persistence state properties.*
+```json
+"type": "ohthetreesyoullgrow:tree_from_nbt_v1",
+  "config": {
+    "base_location": "ohthetreesyoullgrow:features/trees/testv1/test_tree_trunk1",
+    "canopy_location": "ohthetreesyoullgrow:features/trees/testv1/test_tree_canopy1",
+    "can_grow_on_filter": {
+      "type": "minecraft:matching_block_tag",
+      "tag": "minecraft:dirt"
+    },
+    "can_leaves_place_filter": {
+      "type": "minecraft:replaceable"
+    }, 
+    "decorators": [
+      {
+        "type": "minecraft:alter_ground",
+        "provider": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "minecraft:moss_block"
+          }
+        }
+      },
+      {
+        "type": "minecraft:leave_vine",
+        "probability": 0.5
+      },
+      {
+        "type": "minecraft:beehive",
+        "probability": 0.2
+      }
+    ],
+    "height": {
+      "type": "minecraft:uniform",
+      "value": {
+        "max_inclusive": 10,
+        "min_inclusive": 5
+      }
+    },
+    "leaves_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:jungle_leaves",
+        "Properties": {
+          "distance": "7",
+          "persistent": "false",
+          "waterlogged": "false"
+        }
       }
     }
 }
