@@ -1,0 +1,1 @@
+Please make sure to do the steps in the [Making And Saving Your Tree Pieces](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/wiki/Making-And-Saving-Your-Tree-Pieces!) section first.
