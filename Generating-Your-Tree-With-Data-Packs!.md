@@ -304,7 +304,10 @@ This should now store your tree's NBT pieces in your data pack.
           "waterlogged": "false"
         }
       }
-    }
+    },
+    "leaves_target": [
+      "minecraft:oak_leaves"
+    ]
 }
 ```
 *Make sure to add commas after each field definition if it has a field defined after it!*
