@@ -587,5 +587,18 @@ Our final file should look like:
 ```
 
 
-# Creating your tree placed feature
+# Creating your tree-placed feature
+1. Head back to the `worldgen` folder in your datapack.
 
+2. Create a new folder named `placed_feature`: 
+
+![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/5398d874-b6e9-44ef-80f2-dcd75516d647)
+
+3. In the `placed_feature` folder make a file named `<tree_name>.json`:
+![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/83ef30c4-fbf9-4786-ab20-faf981218d2f)
+
+4. Use the [Minecraft Wiki's article on Placed Features](https://minecraft.wiki/w/Placed_feature) to define your placement for whichever conditions you'd like.
+
+
+# Spawning your tree-placed feature.
+There are various ways to spawn your feature whether replacing an existing feature, using a Mod Loader's feature API, or adding them to your biome. I highly suggest googling for your use case. *I will expand on this later on but at the moment I do not have the time to do so*.
