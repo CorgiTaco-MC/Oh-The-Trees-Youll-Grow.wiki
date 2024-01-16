@@ -158,7 +158,7 @@ This should now store your tree's NBT pieces in your data pack.
 *Make sure to add commas after each field definition if it has a field defined after it!*
 
 
-5. The sixth config value we will define is our tree's height. We use Mojang's provided int providers to let us obtain a range of numbers or a single  constant number. In this example we will use Mojang's Uniform Int Provider which lets us get a random number between a min and max range. This field is defined by `"height"`
+5. The sixth config value we will define is our tree's height. We use Mojang's provided int providers to let us obtain a range of numbers or a single  constant number. In this example we will use Mojang's Uniform Int Provider which lets us get a random number between a min and max range. This field is defined by `"height"`.
 ```json
 "type": "ohthetreesyoullgrow:tree_from_nbt_v1",
   "config": {
@@ -189,7 +189,14 @@ This should now store your tree's NBT pieces in your data pack.
         "type": "minecraft:beehive",
         "probability": 0.2
       }
-    ]
+    ],
+    "height": {
+      "type": "minecraft:uniform",
+      "value": {
+        "max_inclusive": 10,
+        "min_inclusive": 5
+      }
+    }
 }
 ```
 *Make sure to add commas after each field definition if it has a field defined after it!*
