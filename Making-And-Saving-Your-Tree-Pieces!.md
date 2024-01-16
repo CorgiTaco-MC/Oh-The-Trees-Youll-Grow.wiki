@@ -48,3 +48,34 @@
 
 7. Go back into the Structure Block and press SAVE on the right-hand side:
 ![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/01ebc915-ce3d-42be-9bdc-80f2c2ff679c)
+
+# Retrieving Your Save Pieces
+
+## Singleplayer
+1. Exit your singleplayer world.
+![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/ee58913f-75e4-4dd6-aac6-2dd734400527)
+
+2. Press "SinglePlayer"
+
+3. Select the world with your pieces.
+![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/873c08cb-12d0-4e4c-976d-fb96bb461a73)
+
+4. Press "Edit"
+![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/41068c15-c95b-40a1-998d-d5d0cd072863)
+
+
+5. Press "Open World Folder".
+![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/65494556-2702-4c52-b769-dcdbbe013c51)
+
+
+6. Open the "generated" folder.
+![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/b3c93d79-2230-4f49-83c1-a8911848b834)
+
+
+7. Right-click the folder with your namespace and press copy.
+![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/80707e2e-0638-4e95-9814-a4fc877d1f8a)
+
+
+8. Paste the folder into another folder so you can save it and have easy access to it.
+![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/6c76f78c-f1cc-4cfb-9c03-04dcd8f2a491)
+
