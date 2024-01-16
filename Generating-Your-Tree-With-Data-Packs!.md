@@ -51,4 +51,20 @@ This should now store your tree's NBT pieces in your data pack.
 
 ![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/0d0500ae-22cd-44f0-a7a1-9c4e12f3a175)
 
+# Creating your configured feature.
+
+1. In the `configured_feature` folder make a file named `<tree_name>.json`: 
+
+![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/b20e8f23-8f42-47a0-b0ec-ad560917530f)
+
+2. Open the `<tree_name>.json` file in a text editor and paste the following into the file:
+
+```json
+{
+  "type": "ohthetreesyoullgrow:tree_from_nbt_v1",
+  "config": {
+  }
+}
+```
+![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/415f70de-b040-4786-a6c5-a5ee02ab1ac9)
 
