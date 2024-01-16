@@ -255,7 +255,7 @@ This should now store your tree's NBT pieces in your data pack.
 ```
 *Make sure to add commas after each field definition if it has a field defined after it!*
 
-8. The eight config value we will define is our tree's leaves target. This is a list of the type of leave blocks we used in our structure/NBT that we want to target to replace with our `"leaves_provider"`. If you used oak leaves in your structure/NBT set oak leaves as the target. If you used oak, azalea, and jungle leaves in your structure/NBT set oak, azalea, and jungle leaves as the leaves target. This field is defined as `"leaves_target"`.
+8. The eight config value we will define is our tree's leaves target. This is a list of the type of leave blocks we used in our structure/NBT that we want to target to replace with our `"leaves_provider"`. If you used oak leaves in your structure/NBT set oak leaves as the target. If you used oak, azalea, and jungle leaves in your structure/NBT set oak, azalea, and jungle leaves as the leaves target. Applied to both canopy and trunk pieces. This field is defined as `"leaves_target"`.
 ```json
 "type": "ohthetreesyoullgrow:tree_from_nbt_v1",
   "config": {
