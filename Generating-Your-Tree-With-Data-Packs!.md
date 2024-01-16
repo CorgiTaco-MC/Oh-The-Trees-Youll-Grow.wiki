@@ -51,7 +51,7 @@ This should now store your tree's NBT pieces in your data pack.
 
 ![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/0d0500ae-22cd-44f0-a7a1-9c4e12f3a175)
 
-# Creating your configured feature.
+# Creating your tree configured feature.
 
 1. In the `configured_feature` folder make a file named `<tree_name>.json`: 
 
@@ -66,5 +66,26 @@ This should now store your tree's NBT pieces in your data pack.
   }
 }
 ```
+
 ![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/415f70de-b040-4786-a6c5-a5ee02ab1ac9)
 
+3. Inside of the `"config" {}` brackets we will now begin configuring our tree for generation.
+
+## Configuring your Tree Configured Feature
+1. The first config value we will define is the path to our trunk structure piece/nbt for the `"base_location"` field (*this is what you pasted inside of the "Structure Name" inside of the Structure block! So it should look something like: `namespace:features/trees/<tree_type>/<tree_type>_trunk1`): 
+```json
+"type": "ohthetreesyoullgrow:tree_from_nbt_v1",
+  "config": {
+    "base_location": "ohthetreesyoullgrow:features/trees/testv1/test_tree_trunk1"
+}
+```
+
+2. The second config value we will define is the path to our canopy structure piece/nbt for the `"canopy_location"` field (*this is what you pasted inside of the "Structure Name" inside of the Structure block! So it should look something like: `namespace:features/trees/<tree_type>/<tree_type>_canopy1`): 
+```json
+"type": "ohthetreesyoullgrow:tree_from_nbt_v1",
+  "config": {
+    "base_location": "ohthetreesyoullgrow:features/trees/testv1/test_tree_trunk1",
+    "canopy_location": "ohthetreesyoullgrow:features/trees/testv1/test_tree_canopy1"
+}
+```
+*Make sure to add commas after each field definition if it has a field defined after it!*
