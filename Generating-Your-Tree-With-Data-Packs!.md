@@ -113,6 +113,9 @@ This should now store your tree's NBT pieces in your data pack.
     "can_grow_on_filter": {
       "type": "minecraft:matching_block_tag",
       "tag": "minecraft:dirt"
+    },
+    "can_leaves_place_filter": {
+      "type": "minecraft:replaceable"
     }
 }
 ```
