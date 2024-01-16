@@ -90,7 +90,7 @@ This should now store your tree's NBT pieces in your data pack.
 ```
 *Make sure to add commas after each field definition if it has a field defined after it!*
 
-3. The third config value we will define is the block filter for which this tree is allowed to grow on. This filter works by checking all of the red wool positions defined by the trunk and ensuring all of these positions reach a block that meets the criteria of this filter. For this example we will be using Minecraft's Matching block tag filter for dirt blocks. The filter is defined by the `can_grow_on_filter` field.
+3. The third config value we will define is the block filter for which this tree is allowed to grow on. This filter works by checking all of the red wool positions defined by the trunk and ensuring all of these positions reach a block that meets the criteria of this filter. For this example we will be using Minecraft's Matching block tag filter for dirt blocks. The filter is defined by the `"can_grow_on_filter"` field.
 ```json
 "type": "ohthetreesyoullgrow:tree_from_nbt_v1",
   "config": {
@@ -104,7 +104,7 @@ This should now store your tree's NBT pieces in your data pack.
 ```
 *Make sure to add commas after each field definition if it has a field defined after it!*
 
-4. The fourth config value we will define is the block filter for which this tree's leaves are allowed to place. This filter works by checking all of the leaves defined by the trunk and canopy and checking that each leaves block meets the criteria of this filter before placing itself. For this example we will be using Minecraft's Replaceable block filter. The filter is defined by the `can_grow_on_filter` field.
+4. The fourth config value we will define is the block filter for which this tree's leaves are allowed to place. This filter works by checking all of the leaves defined by the trunk and canopy and checking that each leaves block meets the criteria of this filter before placing itself. For this example we will be using Minecraft's Replaceable block filter. The filter is defined by the `"can_leaves_place_filter"` field.
 ```json
 "type": "ohthetreesyoullgrow:tree_from_nbt_v1",
   "config": {
@@ -121,7 +121,44 @@ This should now store your tree's NBT pieces in your data pack.
 ```
 *Make sure to add commas after each field definition if it has a field defined after it!*
 
-5. The fifth config value we will define is a list of tree decorators. Tree decorators are a vanilla system used in vanilla trees, they're responsible for placing decorations on trees such as but not limited to: Vines, Beehives, Podzol disks(beneath large source trees). Mods may add additional decorators and we may be able to use these! For this example we will be using Minecraft's beehive, vine, and podzol disk tree decorators. The list of decorators is defined by the `decorators` field and it must accept an array.
+5. The fifth config value we will define is a list of tree decorators. Tree decorators are a vanilla system used in vanilla trees, they're responsible for placing decorations on trees such as but not limited to: Vines, Beehives, Podzol disks(beneath large source trees). Mods may add additional decorators and we may be able to use these! For this example we will be using Minecraft's beehive, vine, and podzol disk tree decorators. The list of decorators is defined by the `"decorators"` field and it must accept an array.
+```json
+"type": "ohthetreesyoullgrow:tree_from_nbt_v1",
+  "config": {
+    "base_location": "ohthetreesyoullgrow:features/trees/testv1/test_tree_trunk1",
+    "canopy_location": "ohthetreesyoullgrow:features/trees/testv1/test_tree_canopy1",
+    "can_grow_on_filter": {
+      "type": "minecraft:matching_block_tag",
+      "tag": "minecraft:dirt"
+    },
+    "can_leaves_place_filter": {
+      "type": "minecraft:replaceable"
+    }, 
+    "decorators": [
+      {
+        "type": "minecraft:alter_ground",
+        "provider": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "minecraft:moss_block"
+          }
+        }
+      },
+      {
+        "type": "minecraft:leave_vine",
+        "probability": 0.5
+      },
+      {
+        "type": "minecraft:beehive",
+        "probability": 0.2
+      }
+    ]
+}
+```
+*Make sure to add commas after each field definition if it has a field defined after it!*
+
+
+5. The sixth config value we will define is our tree's height. We use Mojang's provided int providers to let us obtain a range of numbers or a single  constant number. In this example we will use Mojang's Uniform Int Provider which lets us get a random number between a min and max range. This field is defined by `"height"`
 ```json
 "type": "ohthetreesyoullgrow:tree_from_nbt_v1",
   "config": {
