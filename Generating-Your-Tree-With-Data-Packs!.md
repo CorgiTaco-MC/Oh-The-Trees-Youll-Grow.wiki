@@ -597,7 +597,7 @@ Our final file should look like:
 3. In the `placed_feature` folder make a file named `<tree_name>.json`:
 ![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/83ef30c4-fbf9-4786-ab20-faf981218d2f)
 
-4. Use the [Minecraft Wiki's article on Placed Features](https://minecraft.wiki/w/Placed_feature) to define your placement for whichever conditions you'd like.
+4. Use the [Minecraft Wiki's article on Placed Features](https://minecraft.wiki/w/Placed_feature) and/or [Misode's Placed Feature Generator](https://misode.github.io/worldgen/placed-feature/) to define your placement for whichever conditions you'd like.
 
 
 # Spawning your tree-placed feature.
