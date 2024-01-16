@@ -79,3 +79,5 @@
 8. Paste the folder into another folder so you can save it and have easy access to it.
 ![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/6c76f78c-f1cc-4cfb-9c03-04dcd8f2a491)
 
+
+Move on to the [next step](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/wiki/Generating-Your-Tree-With-Data-Packs!)!
