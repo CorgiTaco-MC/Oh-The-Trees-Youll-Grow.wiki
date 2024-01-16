@@ -1,1 +1,54 @@
 Please make sure to do the steps in the [Making And Saving Your Tree Pieces](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/wiki/Making-And-Saving-Your-Tree-Pieces!) section first.
+
+# Make your Data Pack skeleton!
+
+1. Make a new folder with whatever name of your choice. This will be your data pack's name.
+
+![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/1a7e2058-7f51-4aba-a927-db69bc55a1e3)
+
+2. Create a file named `pack.mcmeta` in the folder you made.
+
+![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/165651c6-f65d-48cc-a38d-d6545aac098f)
+
+3. Open the `pack.mcmeta` file with a text editor like Notepad.
+
+![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/5714010c-9979-44f5-8b68-420efb6c9e6c)
+
+4. Paste in the following:
+
+```json
+{
+    "pack": {
+        "description": "Data pack details here.",
+        "pack_format": 15
+    }
+}
+```
+
+![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/f6ea4797-08a1-4aa9-bee3-0af74fb65e57)
+
+5. Change `Data pack details here.` to whatever description you'd like just keep the description within the quotes: 
+
+![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/62691356-c674-4b49-8494-ae1564a16ed0)
+
+6. Save the file and exit the text editor.
+
+7. Make a new folder and name it `data`:
+
+![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/75269858-48f8-414d-867e-092824ca5616)
+
+8. Copy the folder you saved from [Making And Saving Your Tree Pieces](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/wiki/Making-And-Saving-Your-Tree-Pieces!#retrieving-your-save-pieces) that contains your structure pieces into the `data` folder:
+
+![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/3f64827b-49fa-49ee-9e85-d1cc82ff7436)
+
+This should now store your tree's NBT pieces in your data pack.
+
+9. Go into your `<namespace>` folder and create a new folder with the name `worldgen`:
+
+![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/79e1ca20-69b6-45f9-a200-9cd93fdb98d0)
+
+10. In the `worldgen` folder make another folder named `configured_feature`:
+
+![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/0d0500ae-22cd-44f0-a7a1-9c4e12f3a175)
+
+
