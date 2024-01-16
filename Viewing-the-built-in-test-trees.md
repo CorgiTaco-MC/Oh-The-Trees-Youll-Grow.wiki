@@ -45,3 +45,4 @@ You will now have placed one of the components of the tree!
 
 5. You will find all the structure and world generation configured and placed features in the `worldgen` and `structures` folders. This will allow you to see how the test trees were made!
 
+Be sure to check this out: [Making And Saving Your Tree Pieces](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/wiki/Making-And-Saving-Your-Tree-Pieces!) to get started on making your own fully custom trees today!
