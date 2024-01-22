@@ -53,6 +53,8 @@ This should now store your tree's NBT pieces in your data pack.
 
 # Creating your tree configured feature.
 
+### Access a json generator for the feature [here](https://misode.github.io/ohthetreesyoullgrow/feature/)
+
 1. In the `configured_feature` folder make a file named `<tree_name>.json`:
 
 ![image](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/assets/66983020/b20e8f23-8f42-47a0-b0ec-ad560917530f)
